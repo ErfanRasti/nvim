@@ -20,6 +20,7 @@ return {
       "taplo",
       "tree-sitter-cli",
       "vtsls",
+      "nixfmt",
       -- "harper-ls",
     },
   },
